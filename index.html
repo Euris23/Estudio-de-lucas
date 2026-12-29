@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Bíblico: El Evangelio de Lucas</title>
+    <link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+    <div class="deck-wrapper">
+        <header class="slide-topbar">
+            <div class="slide-topbar-title">ESTUDIO BÍBLICO • EL EVANGELIO DE LUCAS</div>
+            <div class="slide-controls">
+                <button class="nav-btn" id="btnPrev" onclick="prevSlide()">← Anterior</button>
+                <select class="slide-select" id="slideSelect" onchange="goToSlide(Number(this.value))"></select>
+                <button class="nav-btn" id="btnNext" onclick="nextSlide()">Siguiente →</button>
+            </div>
+        </header>
+
+        <nav class="journey-path" id="journeyPath"></nav>
+
+        <main class="slide-stage" id="slideStage"></main>
+    </div>
+
+    <script src="data.js?v=4"></script>
+    <script src="app.js?v=4"></script>
+</body>
+</html>
